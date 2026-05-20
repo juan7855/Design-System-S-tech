@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sima Tech — Design System</title>
+<meta name="description" content="Sistema de diseño de Sima Tech: tokens, tipografía, color, espaciado, componentes y prototipos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* Tiny icon helper for inline Lucide-style strokes */
+  .ico { width: 24px; height: 24px; stroke: currentColor; stroke-width: 1.75; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+</style>
+</head>
+<body>
+
+<!-- ============ Sticky nav ============ -->
+<nav class="nav">
+  <a class="nav-brand" href="#top">
+    <img src="assets/sima-tech-logo.png" alt="Sima Tech">
+    <span>Design System</span>
+    <span class="ver">v 1.0 · 2026</span>
+  </a>
+  <div class="nav-links">
+    <a href="#brand">Marca</a>
+    <a href="#color">Color</a>
+    <a href="#type">Tipografía</a>
+    <a href="#type-secondary">Editorial</a>
+    <a href="#spacing">Espaciado</a>
+    <a href="#components">Componentes</a>
+    <a href="#glass">Glass</a>
+    <a href="#icons">Iconografía</a>
+    <a href="#prototypes">Prototipos</a>
+  </div>
+</nav>
+
+<!-- ============ Hero ============ -->
+<header class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero-eye">Sistema de diseño · ES-LATAM</div>
+    <h1>
+      Cómo se ve,<br>
+      cómo se siente y<br>
+      cómo se <span class="accent">escribe</span><br>
+      <span class="ghost">Sima Tech.</span>
+    </h1>
+    <div class="hero-meta">
+      <div class="row">
+        <span class="k">Versión</span>
+        <span class="v">1.0 — Mayo 2026</span>
+      </div>
+      <div class="row">
+        <span class="k">Cobertura</span>
+        <span class="v">Web · Dashboards · Social · Sales</span>
+      </div>
+      <div class="row">
+        <span class="k">Tipografía</span>
+        <span class="v">Neue Montreal · Light / Regular / Bold</span>
+      </div>
+      <div class="row">
+        <span class="k">Paleta base</span>
+        <span class="v">Negro · Naranja · Ámbar · Quemado</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ Brand ============ -->
+<section class="section" id="brand">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">01 · Marca</div>
+        <h2 class="section-title">Restricción es sofisticación.</h2>
+      </div>
+      <p class="section-lede">
+        Cinco principios sostienen cada decisión. <span class="accent">Apple-level restraint</span> aplicado a una consultora B2B: precisión técnica con calidez humana.
+      </p>
+    </div>
+    <div class="brand-grid">
+      <div class="brand-logo-card">
+        <img src="assets/sima-tech-logo.png" alt="Logo Sima Tech">
+        <span class="tag">Logo · uso primario sobre negro</span>
+      </div>
+      <div class="principles">
+        <div class="principle">
+          <span class="n">01</span>
+          <div>
+            <div class="t">Restricción es sofisticación.</div>
+            <div class="d">El naranja es poderoso porque se usa con avaricia. Nunca inundar.</div>
+          </div>
+        </div>
+        <div class="principle">
+          <span class="n">02</span>
+          <div>
+            <div class="t">Fotografía sobre ilustración.</div>
+            <div class="d">Personas reales, tecnología real. Tratamiento oscuro y cinemático.</div>
+          </div>
+        </div>
+        <div class="principle">
+          <span class="n">03</span>
+          <div>
+            <div class="t">La tipografía carga la jerarquía.</div>
+            <div class="d">Contraste de tamaño y peso. No dependemos del color para estructurar.</div>
+          </div>
+        </div>
+        <div class="principle">
+          <span class="n">04</span>
+          <div>
+            <div class="t">Cada pixel es intencional.</div>
+            <div class="d">El espacio muerto está diseñado, no sobrante. Si no sirve, se elimina.</div>
+          </div>
+        </div>
+        <div class="principle">
+          <span class="n">05</span>
+          <div>
+            <div class="t">Densidad premium.</div>
+            <div class="d">Información rica sin saturar. Una idea por viewport, ejecutada con precisión.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Color ============ -->
+<section class="section" id="color">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">02 · Color</div>
+        <h2 class="section-title">Negro 60. Naranja 30. Ámbar 10.</h2>
+      </div>
+      <p class="section-lede">
+        El negro domina. El naranja puntúa. El ámbar matiza. <span class="accent">Nunca más de dos acentos por composición.</span>
+      </p>
+    </div>
+    <div class="color-grid">
+      <div class="swatch sw-black">
+        <span class="role">60% · Primary</span>
+        <div>
+          <div class="name">Sima Black</div>
+          <div class="hex">#000000</div>
+        </div>
+        <span class="pct">Surfaces · hero</span>
+      </div>
+      <div class="swatch sw-orange">
+        <span class="role">30% · Secondary</span>
+        <div>
+          <div class="name">Sima Orange</div>
+          <div class="hex">#FF9123</div>
+        </div>
+        <span class="pct">Headlines · CTAs</span>
+      </div>
+      <div class="swatch sw-amber">
+        <span class="role">10% · Warm accent</span>
+        <div>
+          <div class="name">Golden Amber</div>
+          <div class="hex">#F4BC71</div>
+        </div>
+        <span class="pct">Badges · hover</span>
+      </div>
+      <div class="swatch sw-burnt">
+        <span class="role">Deep accent</span>
+        <div>
+          <div class="name">Burnt Orange</div>
+          <div class="hex">#993D00</div>
+        </div>
+        <span class="pct">Bordes · divisores</span>
+      </div>
+    </div>
+    <div class="neutrals">
+      <div class="neutral n-white">
+        <span class="role">Text on dark</span>
+        <div><div class="name">White</div><div class="hex">#FFFFFF</div></div>
+      </div>
+      <div class="neutral n-paper">
+        <span class="role">Light bg</span>
+        <div><div class="name">Paper</div><div class="hex">#F5F5F5</div></div>
+      </div>
+      <div class="neutral n-gray">
+        <span class="role">Muted text</span>
+        <div><div class="name">Gray</div><div class="hex">#8A8A8A</div></div>
+      </div>
+      <div class="neutral n-near">
+        <span class="role">Dark surface</span>
+        <div><div class="name">Near-Black</div><div class="hex">#1A1A1A</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Typography ============ -->
+<section class="section" id="type">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">03 · Tipografía</div>
+        <h2 class="section-title">Una sola familia. Tres pesos. Mucho silencio.</h2>
+      </div>
+      <p class="section-lede">
+        Neue Montreal en Light, Regular y Bold. La jerarquía la construyen el <span class="accent">tamaño y el espacio</span>, no el color.
+      </p>
+    </div>
+    <div class="type-grid">
+      <div class="type-specimen">
+        <p class="glyph">Aa</p>
+        <div class="label">
+          <span>Neue Montreal · Bold · 240</span>
+          <span>tracking −0.06em</span>
+        </div>
+      </div>
+      <div class="type-scale">
+        <div class="type-row">
+          <span class="ty-tag">display</span>
+          <span class="ty-specimen" style="font-size: 42px;">Su operación</span>
+          <span class="ty-meta">72 · 700 · −0.02em</span>
+        </div>
+        <div class="type-row">
+          <span class="ty-tag">h1</span>
+          <span class="ty-specimen" style="font-size: 32px;">Headline</span>
+          <span class="ty-meta">48 · 700</span>
+        </div>
+        <div class="type-row">
+          <span class="ty-tag">h2</span>
+          <span class="ty-specimen" style="font-size: 26px;">Sección</span>
+          <span class="ty-meta">36 · 700</span>
+        </div>
+        <div class="type-row">
+          <span class="ty-tag">h3</span>
+          <span class="ty-specimen" style="font-size: 22px;">Subsección</span>
+          <span class="ty-meta">28 · 700</span>
+        </div>
+        <div class="type-row">
+          <span class="ty-tag">body-l</span>
+          <span class="ty-specimen reg" style="font-size: 18px;">Auditamos, migramos y operamos.</span>
+          <span class="ty-meta">18 · 400 · 1.5</span>
+        </div>
+        <div class="type-row">
+          <span class="ty-tag">body</span>
+          <span class="ty-specimen reg" style="font-size: 15px;">Párrafos densos, oraciones cortas.</span>
+          <span class="ty-meta">16 · 400 · 1.5</span>
+        </div>
+        <div class="type-row">
+          <span class="ty-tag">caption</span>
+          <span class="ty-specimen light" style="font-size: 13px;">12 May 2026 · S/4HANA 2023</span>
+          <span class="ty-meta">12 · 300 · +0.03em</span>
+        </div>
+        <div class="type-row">
+          <span class="ty-tag">overline</span>
+          <span class="ty-specimen reg" style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.18em;">Servicios · LATAM</span>
+          <span class="ty-meta">11 · 400 · +0.18em</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Type secondary (editorial pairing) ============ -->
+<section class="section" id="type-secondary">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">04 · Tipografía editorial</div>
+        <h2 class="section-title">Una hermana <span class="serif-italic">editorial</span>.</h2>
+      </div>
+      <p class="section-lede">
+        Neue Montreal carga UI y headlines. Para <span class="accent">long-form</span> — case studies, propuestas, reportes — pareamos con <span class="accent">Tiempos Text</span>: diseñada por el mismo tipógrafo. Continúa, no compite.
+      </p>
+    </div>
+
+    <!-- Glyph pairing -->
+    <div class="pairing">
+      <div class="pair-face">
+        <div>
+          <div class="pair-role">Display · UI · body corto</div>
+          <p class="pair-glyph">Ag</p>
+        </div>
+        <dl class="pair-meta">
+          <div><dt>Familia</dt><dd>Neue Montreal</dd></div>
+          <div><dt>Foundry</dt><dd>Pangram Pangram</dd></div>
+          <div><dt>Pesos</dt><dd>300 · 400 · 700</dd></div>
+        </dl>
+      </div>
+      <div class="pair-face">
+        <div>
+          <div class="pair-role">Editorial · long-form · citas</div>
+          <p class="pair-glyph serif">Ag</p>
+        </div>
+        <dl class="pair-meta">
+          <div><dt>Familia</dt><dd>Tiempos Text</dd></div>
+          <div><dt>Foundry</dt><dd>Klim Type</dd></div>
+          <div><dt>Pesos</dt><dd>400 · 400 italic · 600</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <!-- Specimens in context -->
+    <div class="specimens">
+      <div class="spec-card">
+        <p class="spec-lab">Caso de estudio · <b>body length</b></p>
+        <div class="editorial">
+          <p><span class="drop">L</span>a entidad operaba sobre un ECC envejecido que limitaba cierres, retrasaba conciliaciones y obligaba a equipos enteros a sostener procesos que el software debió haber resuelto. La pregunta no era <em>si migrar</em>, sino cómo hacerlo sin detener un solo minuto la operación.</p>
+          <p>Catorce semanas después, la entidad operaba en S/4HANA. Sin cierre, sin downtime, sin reportes a medias. La diferencia entre una migración que arde y una que se entrega está en la disciplina del recorte.</p>
+        </div>
+      </div>
+
+      <div class="spec-card">
+        <p class="spec-lab">Pull quote · <b>caso · banca</b></p>
+        <blockquote class="quote">Migramos a S/4HANA en catorce semanas sin un solo minuto de cierre.</blockquote>
+        <div class="quote-cite"><b>CIO</b> · Entidad financiera regional, Colombia</div>
+      </div>
+
+      <div class="spec-card wide">
+        <p class="spec-lab">Jerarquía en propuesta · <b>headline → standfirst → body</b></p>
+        <h3 class="hier-h">Su SAP, sin fricción.</h3>
+        <p class="hier-stand">Una propuesta que audita, prioriza y entrega — en el orden en que el negocio lo necesita, no en el orden que el integrador prefiere.</p>
+        <p class="hier-body">Trabajamos sobre cuatro disciplinas: auditoría técnica del core, identificación de cuellos de botella operativos, plan de migración por olas, y operación 24/7 una vez en producción. Cada fase tiene entregables medibles antes de empezar.</p>
+      </div>
+    </div>
+
+    <!-- Why this pairing -->
+    <div class="why-grid">
+      <h3 class="why-title">Por qué esta pareja, no otra.</h3>
+      <div class="why-reasons">
+        <div class="why-reason">
+          <div class="why-n">01</div>
+          <h4>Mismo origen, mismo ADN</h4>
+          <p>Tiempos y Neue Montreal comparten contraste, altura-x y proporción. No es colisión — es continuación.</p>
+        </div>
+        <div class="why-reason">
+          <div class="why-n">02</div>
+          <h4>Editorial sin pomposidad</h4>
+          <p>La serif del Financial Times. Lujosa por restricción, no por adorno tipográfico.</p>
+        </div>
+        <div class="why-reason">
+          <div class="why-n">03</div>
+          <h4>Diacríticos latinos impecables</h4>
+          <p>Tildes, eñes y ¿¡ dibujados con intención. Crítico para un sistema ES-LATAM primary.</p>
+        </div>
+        <div class="why-reason">
+          <div class="why-n">04</div>
+          <h4>Lectura larga sin fatiga</h4>
+          <p>El sans pesa a 18px sostenidos. La serif respira: aumenta tiempo en página donde la marca convence.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Licensing options -->
+    <div class="alts">
+      <div class="alts-head">Opciones de licenciamiento</div>
+      <div class="alts-grid">
+        <div class="alt primary">
+          <div class="alt-pill rec">Recomendada · pagada</div>
+          <div>
+            <div class="alt-name">Tiempos Text</div>
+            <div class="alt-foundry">Klim Type Foundry · Kris Sowersby</div>
+            <p class="alt-why">La elección obvia. Diseñada por el tipógrafo de Neue Montreal. Usada por publicaciones premium. Licencia perpetua por dominio.</p>
+          </div>
+          <div class="alt-price">Licencia web · desde <b>USD 250</b> / dominio</div>
+        </div>
+
+        <div class="alt">
+          <div class="alt-pill free">Alternativa · gratuita</div>
+          <div>
+            <div class="alt-name">Source Serif 4</div>
+            <div class="alt-foundry">Adobe · Frank Grießhammer · OFL</div>
+            <p class="alt-why">La mejor opción gratuita. Editorial limpia, rango de pesos amplio, diacríticos cuidados. Excelente puente hasta comprar Tiempos.</p>
+          </div>
+          <div class="alt-price">Google Fonts · <b>Gratuita</b> · OFL</div>
+        </div>
+
+        <div class="alt">
+          <div class="alt-pill alt-tag">Considerada · descartada</div>
+          <div>
+            <div class="alt-name">GT Alpina</div>
+            <div class="alt-foundry">Grilli Type</div>
+            <p class="alt-why">Hermosa, alta contraste, demasiado editorial. Empujaría la marca hacia luxury-magazine, no consultoría tech.</p>
+          </div>
+          <div class="alt-price">Licencia web · desde <b>USD 600</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Spacing ============ -->
+<section class="section" id="spacing">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">05 · Espaciado &amp; geometría</div>
+        <h2 class="section-title">Octavas de ocho.</h2>
+      </div>
+      <p class="section-lede">
+        Escala base 8pt. Cuatro radios fijos. <span class="accent">Sin valores inventados</span> — si no está en la escala, no existe.
+      </p>
+    </div>
+    <div class="spacing-3col">
+      <div class="spacing-scale">
+        <h3>Escala 8pt</h3>
+        <div class="bars">
+          <div class="step"><div class="bar" style="height: 4px;"></div><div class="meta"><b>4</b><br>sp-1</div></div>
+          <div class="step"><div class="bar" style="height: 8px;"></div><div class="meta"><b>8</b><br>sp-2</div></div>
+          <div class="step"><div class="bar" style="height: 16px;"></div><div class="meta"><b>16</b><br>sp-3</div></div>
+          <div class="step"><div class="bar" style="height: 24px;"></div><div class="meta"><b>24</b><br>sp-4</div></div>
+          <div class="step"><div class="bar" style="height: 32px;"></div><div class="meta"><b>32</b><br>sp-5</div></div>
+          <div class="step"><div class="bar" style="height: 48px;"></div><div class="meta"><b>48</b><br>sp-6</div></div>
+          <div class="step"><div class="bar" style="height: 64px;"></div><div class="meta"><b>64</b><br>sp-7</div></div>
+          <div class="step"><div class="bar" style="height: 96px;"></div><div class="meta"><b>96</b><br>sp-8</div></div>
+          <div class="step"><div class="bar" style="height: 128px;"></div><div class="meta"><b>128</b><br>sp-9</div></div>
+        </div>
+      </div>
+      <div class="radii-grid">
+        <h3>Radios</h3>
+        <div class="radii-row">
+          <div class="radii-cell">
+            <div class="radii-shape btn"></div>
+            <span class="lbl"><b>4px</b><br>Botones · inputs</span>
+          </div>
+          <div class="radii-cell">
+            <div class="radii-shape card"></div>
+            <span class="lbl"><b>8px</b><br>Cards · containers</span>
+          </div>
+          <div class="radii-cell">
+            <div class="radii-shape img"></div>
+            <span class="lbl"><b>0px</b><br>Imágenes · hero</span>
+          </div>
+          <div class="radii-cell">
+            <div class="radii-shape pill"></div>
+            <span class="lbl"><b>999px</b><br>Tags · badges</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Components ============ -->
+<section class="section" id="components">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">06 · Componentes</div>
+        <h2 class="section-title">Piezas que ya sirven.</h2>
+      </div>
+      <p class="section-lede">
+        Botones, campos, tarjetas y estados — todo construido con los tokens. <span class="accent">Nada se reinventa</span> al armar una pantalla.
+      </p>
+    </div>
+    <div class="comp-grid">
+      <div class="comp-card wide">
+        <h4>Botones</h4>
+        <div class="row-c">
+          <button class="btn btn-primary">Transformemos su operación</button>
+          <button class="btn btn-secondary">Ver casos</button>
+          <button class="btn btn-ghost">Hablemos de resultados →</button>
+        </div>
+      </div>
+
+      <div class="comp-card">
+        <h4>Campos</h4>
+        <div class="input-group">
+          <span class="input-label">Correo corporativo</span>
+          <div class="input focused"><span>andrea@</span><span class="caret"></span></div>
+        </div>
+        <div class="input-group">
+          <span class="input-label">Empresa</span>
+          <div class="input"><span class="placeholder">Su empresa</span></div>
+        </div>
+      </div>
+
+      <div class="comp-card">
+        <h4>Badges &amp; estados</h4>
+        <div class="row-c">
+          <span class="pill amber"><span class="dot"></span>En producción</span>
+          <span class="pill outline"><span class="dot"></span>En piloto</span>
+          <span class="pill warn"><span class="dot"></span>Incidencia</span>
+        </div>
+        <div class="row-c">
+          <span class="pill orange">SAP</span>
+          <span class="pill orange">AI</span>
+          <span class="pill orange">Ciber</span>
+        </div>
+      </div>
+
+      <div class="comp-card wide">
+        <h4>Superficies</h4>
+        <div class="surface-row">
+          <div class="surface s-dark">
+            <span class="e">Default · dark</span>
+            <div><div class="t">SAP S/4HANA</div></div>
+          </div>
+          <div class="surface s-light">
+            <span class="e">Paper · light</span>
+            <div><div class="t">Ciberseguridad</div></div>
+          </div>
+          <div class="surface s-accent">
+            <span class="e">Featured · burnt</span>
+            <div><div class="t">IA aplicada</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Glass ============ -->
+<section class="section" id="glass">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">07 · Glass &amp; fotografía</div>
+        <h2 class="section-title">Vidrio sobre cine.</h2>
+      </div>
+      <p class="section-lede">
+        El único caso donde rompemos el radio de 8px. <span class="accent">Glass cards sobre fotografía oscura cinemática</span>, con luz naranja cálida.
+      </p>
+    </div>
+    <div class="glass-show">
+      <div class="glass-frame">
+        <img src="assets/sample-oferta-laboral.png" alt="Sima Tech — Oferta laboral, ejemplo real de glass card sobre fotografía">
+      </div>
+      <div class="glass-notes">
+        <p>Artefacto de reclutamiento real. La tarjeta translúcida sostiene la jerarquía con etiquetas en naranja y valores en blanco. Divisores finos también en naranja al 40%. El titular gigante <em>OFERTA / LABORAL</em> en dos tonos de ámbar refuerza la rítmica del color.</p>
+        <dl class="glass-specs">
+          <div><dt>Card BG</dt><dd>rgba(0,0,0,<b>.55</b>)</dd></div>
+          <div><dt>Blur</dt><dd>backdrop <b>20px</b></dd></div>
+          <div><dt>Radius</dt><dd><b>20px</b> · excepción</dd></div>
+          <div><dt>Borde</dt><dd>1px white <b>10%</b></dd></div>
+          <div><dt>Divisores</dt><dd>1px <b>orange</b> 40%</dd></div>
+          <div><dt>Etiquetas</dt><dd><b>orange</b> · bold</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Icons ============ -->
+<section class="section" id="icons">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">08 · Iconografía</div>
+        <h2 class="section-title">Trazo fino. <em style="font-style: normal; color: var(--fg-muted);">Lucide.</em></h2>
+      </div>
+      <p class="section-lede">
+        Sustituimos con Lucide hasta tener set propio. Stroke 1.75, <span class="accent">currentColor</span>, 16 · 20 · 24 px. Sin emoji. Sin íconos planos rellenos.
+      </p>
+    </div>
+    <div class="icon-grid">
+      <div class="icon-cell"><svg class="ico" viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+      <div class="icon-cell"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="1"/><path d="M3 10h18M9 4v14"/></svg></div>
+      <div class="icon-cell"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+      <div class="icon-cell accent"><svg class="ico" viewBox="0 0 24 24"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg></div>
+      <div class="icon-cell"><svg class="ico" viewBox="0 0 24 24"><path d="M4 17V7l8-4 8 4v10l-8 4z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg></div>
+      <div class="icon-cell"><svg class="ico" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h12"/></svg></div>
+      <div class="icon-cell"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+      <div class="icon-cell accent"><svg class="ico" viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
+      <div class="icon-cell"><svg class="ico" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0z"/><path d="M12 7v5l3 2"/></svg></div>
+      <div class="icon-cell"><svg class="ico" viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 0 0-4z"/><path d="M13 6v12"/></svg></div>
+      <div class="icon-cell"><svg class="ico" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-5.5 7-5.5s7 2 7 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M22 19c0-2.5-1.8-4-4-4"/></svg></div>
+      <div class="icon-cell"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+      <div class="icon-cell"><svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></div>
+      <div class="icon-cell"><svg class="ico" viewBox="0 0 24 24"><path d="M3 12 12 3l9 9M5 10v10h14V10"/></svg></div>
+      <div class="icon-cell"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M9 3v18"/></svg></div>
+      <div class="icon-cell"><svg class="ico" viewBox="0 0 24 24"><path d="M21 12.8V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6.2"/><path d="M22 4 12 14l-3-3"/></svg></div>
+    </div>
+    <div class="icon-note">
+      <span class="lab">Sustitución</span>
+      <span class="txt">Set por defecto: <b>Lucide</b> · stroke 1.75 · currentColor · 16 / 20 / 24px</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Prototypes ============ -->
+<section class="section" id="prototypes">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">09 · Prototipos</div>
+        <h2 class="section-title">El sistema en producción.</h2>
+      </div>
+      <p class="section-lede">
+        Dos superficies de alta fidelidad construidas con los tokens del sistema. <span class="accent">Click para abrir.</span>
+      </p>
+    </div>
+    <div class="proto-grid">
+      <a class="proto-card" href="prototypes/website/">
+        <div class="proto-screen">
+          <div class="scribble">Tecnología que<br><span class="accent">mueve la aguja.</span></div>
+        </div>
+        <div class="proto-body">
+          <span class="eye">Marketing · Web</span>
+          <h3>Sitio público</h3>
+          <p>Nav, hero, stats, servicios, caso de estudio y CTA — la primera impresión de la marca.</p>
+          <span class="proto-cta">Abrir prototipo →</span>
+        </div>
+      </a>
+      <a class="proto-card" href="prototypes/dashboard/">
+        <div class="proto-screen dash">
+          <div class="frame-inner">
+            <div class="side">
+              <div class="nav-dot act"></div>
+              <div class="nav-dot"></div>
+              <div class="nav-dot"></div>
+              <div class="nav-dot"></div>
+              <div class="nav-dot"></div>
+            </div>
+            <div class="main-area">
+              <div class="topb"></div>
+              <div class="kpis">
+                <div class="kpi-mini"><span class="e">Activos</span><span class="v">28</span></div>
+                <div class="kpi-mini"><span class="e">Uptime</span><span class="v">99.98</span></div>
+                <div class="kpi-mini"><span class="e">Tickets</span><span class="v">12</span></div>
+                <div class="kpi-mini"><span class="e">ROI</span><span class="v">3.4×</span></div>
+              </div>
+              <div class="table-mini">
+                <div class="row-mini hi"></div>
+                <div class="row-mini"></div>
+                <div class="row-mini"></div>
+                <div class="row-mini"></div>
+                <div class="row-mini"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="proto-body">
+          <span class="eye">Operación · Dashboard</span>
+          <h3>Tablero corporativo</h3>
+          <p>Sidebar, KPIs, tabla de proyectos y drawer de detalle — la herramienta interna del consultor.</p>
+          <span class="proto-cta">Abrir prototipo →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Footer ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/sima-tech-logo.png" alt="Sima Tech">
+        <p>Sistema de diseño v1.0. Mantenido por el equipo de Sima Tech. Spanish-LATAM primary · English secondary.</p>
+      </div>
+      <div>
+        <h6>Fundamentos</h6>
+        <ul>
+          <li><a href="#color">Color</a></li>
+          <li><a href="#type">Tipografía</a></li>
+          <li><a href="#type-secondary">Editorial</a></li>
+          <li><a href="#spacing">Espaciado</a></li>
+          <li><a href="#icons">Iconografía</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Componentes</h6>
+        <ul>
+          <li><a href="#components">Botones &amp; campos</a></li>
+          <li><a href="#components">Badges &amp; cards</a></li>
+          <li><a href="#glass">Glass cards</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Prototipos</h6>
+        <ul>
+          <li><a href="prototypes/website/">Sitio público</a></li>
+          <li><a href="prototypes/dashboard/">Tablero corporativo</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Sima Tech S.A.S.</span>
+      <span>v 1.0 · Mayo 2026</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

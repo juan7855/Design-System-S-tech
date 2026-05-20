@@ -1,0 +1,210 @@
+/* =============================================================
+   SIMA TECH — Foundations: Color + Type
+   Single source of truth for tokens. Import this in every artifact.
+   ============================================================= */
+
+/* ---------- Webfonts (local) ---------- */
+@font-face {
+  font-family: "Neue Montreal";
+  src: url("./fonts/NeueMontreal-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Neue Montreal";
+  src: url("./fonts/NeueMontreal-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Neue Montreal";
+  src: url("./fonts/NeueMontreal-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ---------- Brand palette ---------- */
+  --sima-black:        #000000;  /* 60% — primary surfaces */
+  --sima-orange:       #FF9123;  /* 30% — headlines, CTAs, accents */
+  --sima-amber:        #F4BC71;  /* 10% — secondary highlights, badges */
+  --sima-burnt:        #993D00;  /* deep — dividers, borders on dark */
+
+  /* ---------- Neutrals ---------- */
+  --sima-white:        #FFFFFF;
+  --sima-paper:        #F5F5F5;  /* light page background */
+  --sima-gray:         #8A8A8A;  /* secondary text */
+  --sima-near-black:   #1A1A1A;  /* card / surface on dark */
+
+  /* ---------- Semantic — dark-first defaults ---------- */
+  --bg:                var(--sima-black);
+  --bg-surface:        var(--sima-near-black);
+  --bg-paper:          var(--sima-paper);
+
+  --fg:                var(--sima-white);
+  --fg-muted:          var(--sima-gray);
+  --fg-inverse:        var(--sima-black);
+
+  --accent:            var(--sima-orange);
+  --accent-soft:       var(--sima-amber);
+  --accent-deep:       var(--sima-burnt);
+
+  --border:            rgba(255,255,255,0.10);
+  --border-strong:     rgba(255,255,255,0.22);
+  --border-deep:       var(--sima-burnt);
+
+  /* ---------- Type families ---------- */
+  --font-sans:         "Neue Montreal", -apple-system, BlinkMacSystemFont,
+                       "Helvetica Neue", Arial, sans-serif;
+  --font-display:      var(--font-sans);          /* sans for display + UI */
+  --font-serif:        "Tiempos Text", "Source Serif 4", "Source Serif Pro",
+                       Georgia, "Times New Roman", serif;  /* editorial body */
+  --font-mono:         ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* ---------- Type scale (px) ---------- */
+  --fs-display-xl:     96px;
+  --fs-display-l:      72px;
+  --fs-display-m:      56px;
+  --fs-h1:             48px;
+  --fs-h2:             36px;
+  --fs-h3:             28px;
+  --fs-h4:             22px;
+  --fs-body-l:         18px;
+  --fs-body:           16px;
+  --fs-body-s:         14px;
+  --fs-caption:        12px;
+  --fs-overline:       11px;
+
+  /* ---------- Weights ---------- */
+  --fw-light:          300;
+  --fw-regular:        400;
+  --fw-bold:           700;
+
+  /* ---------- Line height ---------- */
+  --lh-display:        1.05;
+  --lh-headline:       1.1;
+  --lh-body:           1.5;
+  --lh-caption:        1.4;
+
+  /* ---------- Tracking ---------- */
+  --tr-display:        -0.02em;   /* tight on display */
+  --tr-body:           0;         /* normal on body */
+  --tr-caption:        0.03em;    /* slightly open on Light captions */
+  --tr-overline:       0.12em;    /* wide on overlines / eyebrows */
+
+  /* ---------- Spacing — 8pt scale ---------- */
+  --sp-1:              4px;
+  --sp-2:              8px;
+  --sp-3:              16px;
+  --sp-4:              24px;
+  --sp-5:              32px;
+  --sp-6:              48px;
+  --sp-7:              64px;
+  --sp-8:              96px;
+  --sp-9:              128px;
+
+  /* ---------- Radius ---------- */
+  --radius-image:      0px;       /* images / hero blocks — never rounded */
+  --radius-button:     4px;
+  --radius-card:       8px;
+  --radius-pill:       999px;
+
+  /* ---------- Borders ---------- */
+  --bw-hair:           1px;
+  --bw-focus:          2px;
+  --focus-offset:      2px;
+
+  /* ---------- Grid ---------- */
+  --grid-cols:         12;
+  --grid-gutter:       24px;
+  --grid-max:          1280px;
+
+  /* ---------- Motion ---------- */
+  --ease-out:          cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-in-out:       cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast:          120ms;
+  --dur-base:          200ms;
+  --dur-slow:          320ms;
+}
+
+/* =============================================================
+   Element-level baseline
+   Plug-and-play: applying these classes (or unstyled tags
+   when this file is the only stylesheet) renders to spec.
+   ============================================================= */
+
+html, body {
+  font-family: var(--font-sans);
+  font-weight: var(--fw-regular);
+  font-size:   var(--fs-body);
+  line-height: var(--lh-body);
+  letter-spacing: var(--tr-body);
+  color: var(--fg);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.display-xl, .display-l, .display-m,
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--tr-display);
+  line-height: var(--lh-headline);
+  text-wrap: balance;
+  margin: 0;
+}
+
+.display-xl { font-size: var(--fs-display-xl); line-height: var(--lh-display); }
+.display-l  { font-size: var(--fs-display-l);  line-height: var(--lh-display); }
+.display-m  { font-size: var(--fs-display-m);  line-height: var(--lh-display); }
+
+h1 { font-size: var(--fs-h1); }
+h2 { font-size: var(--fs-h2); }
+h3 { font-size: var(--fs-h3); }
+h4 { font-size: var(--fs-h4); }
+
+p, .body, .body-l, .body-s {
+  font-family: var(--font-sans);
+  font-weight: var(--fw-regular);
+  margin: 0;
+}
+.body-l { font-size: var(--fs-body-l); line-height: var(--lh-body); }
+.body   { font-size: var(--fs-body);   line-height: var(--lh-body); }
+.body-s { font-size: var(--fs-body-s); line-height: var(--lh-body); }
+
+.caption {
+  font-family: var(--font-sans);
+  font-weight: var(--fw-light);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-caption);
+  letter-spacing: var(--tr-caption);
+  color: var(--fg-muted);
+}
+
+.overline {
+  font-family: var(--font-sans);
+  font-weight: var(--fw-regular);
+  font-size: var(--fs-overline);
+  line-height: 1;
+  letter-spacing: var(--tr-overline);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+.muted    { color: var(--fg-muted); }
+.accent   { color: var(--accent); }
+.amber    { color: var(--accent-soft); }
+.inverse  { color: var(--fg-inverse); }
+
+/* Focus — orange ring on dark surfaces */
+:focus-visible {
+  outline: var(--bw-focus) solid var(--accent);
+  outline-offset: var(--focus-offset);
+}
+
+/* Selection */
+::selection { background: var(--accent); color: var(--sima-black); }
